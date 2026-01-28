@@ -1,0 +1,5 @@
+
+
+# install these dependencies to run react app
+
+  npm i axios bootstrap nodemon react react react-dom react-router-dom react-toastify react-icons
